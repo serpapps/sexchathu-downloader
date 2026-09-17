@@ -1,0 +1,11 @@
+﻿/* Basic stylesheet for SEXCHATHU Download Manager */
+#SEXCHATHU-download-manager {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#SEXCHATHU-download-manager .cancel-download-btn:hover {
+  background-color: var(--bg-darker);
+}
+#downloads-container {
+  scrollbar-width: thin;
+}
+
